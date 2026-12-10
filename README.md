@@ -2,13 +2,14 @@
 
 Plugin archives for browsing scientific assets, inspecting captured files, and
 connecting authoring, execution, and visualization workflows to Laboratorium.
+Each plugin has its own release. The distribution repository has no version.
 
 ## Current downloads
 
-These development prereleases bundle linked OKF 0.2 Knowledge covering each
+The current plugin releases bundle linked OKF 0.2 Knowledge covering each
 plugin’s capabilities, workflows, user interface, and backend. The archives
 target Python 3.14 and require a Laboratorium build with the current plugin SDK.
-Each release includes its checksum and validation evidence. [Development catalog](plugins/catalog-development.json)
+Each release includes its checksum and validation evidence. [Plugin catalog](plugins/catalog.json)
 
 | Plugin | Current release | Archive |
 | --- | --- | --- |
@@ -23,21 +24,13 @@ Each release includes its checksum and validation evidence. [Development catalog
 | Oscillator | [0.1.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/oscillator-v0.1.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/oscillator-v0.1.1/oscillator-0.1.1-py314.labplugin) |
 | PHASTA | [0.2.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/phasta-v0.2.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/phasta-v0.2.1/phasta-0.2.1-py314.labplugin) |
 | Stratus | [0.3.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/stratus-v0.3.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/stratus-v0.3.1/stratus-0.3.1-py314.labplugin) |
-| VTI image viewer | [0.2.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/vti-v0.2.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vti-v0.2.1/vti-0.2.1-py314.labplugin) |
-| VTP PolyData viewer | [0.2.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/vtp-v0.2.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vtp-v0.2.1/vtp-0.2.1-py314.labplugin) |
+| VTI image viewer | [0.2.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/vti-v0.2.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vti-v0.2.2/vti-0.2.2-py314.labplugin) |
+| VTP PolyData viewer | [0.2.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/vtp-v0.2.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vtp-v0.2.2/vtp-0.2.2-py314.labplugin) |
 
 ## Install
 
-For the current plugins, open **Plugins → Find plugins → Manage catalogs** and
-add the development catalog URL below. Select that catalog, review the plugin
-and its download, confirm trust, then restart Laboratorium.
-
-```text
-https://raw.githubusercontent.com/Kitware/laboratorium-plugins/main/plugins/catalog-development.json
-```
-
-The default catalog serves the released host. Its API 3 supplement lists browser
-viewers for released builds with API 3 support. [Default catalog](plugins/catalog.json) · [Browser runtime catalog](plugins/catalog-runtime.json)
+Open **Plugins → Find plugins** and select the default Laboratorium catalog.
+Review the plugin and its download, confirm trust, then restart Laboratorium.
 
 ## Runtime requirements
 
@@ -46,6 +39,7 @@ viewers for released builds with API 3 support. [Default catalog](plugins/catalo
   matching worker dependencies before launching Laboratorium.
 - **VTP and VTI** use a shared, checksum-pinned VTK WebAssembly runtime.
   Laboratorium downloads it during installation and reuses its verified cache.
+  [VTK WebAssembly runtime](https://github.com/Kitware/laboratorium-plugins/releases/tag/vtk-wasm-c20df9cb)
 - **Operis** presents scenarios, sweeps, runs, and recorded outputs. The Operis
   application owns cluster execution, recovery, and remote workspace cleanup.
 - **Scientific readers** validate and present captured inputs and package
@@ -54,7 +48,5 @@ viewers for released builds with API 3 support. [Default catalog](plugins/catalo
 ## Maintainers
 
 Build and test in the plugin source repository. Publish the archive, checksum,
-and validation evidence. Update the development catalog with the exact manifest,
-release tag, asset name, size, and SHA-256, then verify installation from the
-published URL. Promote a release to the default catalog when the published
-Laboratorium host supports its SDK requirements.
+and validation evidence. Update the catalog with the exact manifest, release tag, asset name, size, and
+SHA-256, then verify installation from the published URL using the current host.
