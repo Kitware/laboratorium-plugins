@@ -1,0 +1,257 @@
+{
+  "format": 1,
+  "plugins": [
+    {
+      "manifest": {
+        "api_version": 1,
+        "format": 1,
+        "id": "amrex",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "AMReX",
+        "version": "0.2.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "amrex-v0.2.0",
+      "asset": "amrex-0.2.0-py314.labplugin",
+      "sha256": "baa22dff8b3f11842de53d75b787c979d2e5611c37e14fee5eecb5f502b578aa",
+      "size": 37070
+    },
+    {
+      "manifest": {
+        "api_version": 1,
+        "format": 1,
+        "id": "auctoris",
+        "kind": "application",
+        "python": "3.14",
+        "title": "Auctoris",
+        "version": "0.2.7"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "auctoris-v0.2.7",
+      "asset": "auctoris-0.2.7-py314.labplugin",
+      "sha256": "bdf5127755e2969d491762c5d3fb9125a8edc330516539579d40651333653152",
+      "size": 61747
+    },
+    {
+      "manifest": {
+        "api_version": 2,
+        "format": 1,
+        "id": "cinema",
+        "kind": "application",
+        "python": "3.14",
+        "title": "Cinema",
+        "version": "0.2.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "cinema-v0.2.0",
+      "asset": "cinema-0.2.0-py314.labplugin",
+      "sha256": "0137e20bd514409c4dcf4696b766164e1d3c76611488b707f816f9f63553e660",
+      "size": 152647
+    },
+    {
+      "manifest": {
+        "api_version": 1,
+        "format": 1,
+        "id": "conspectus",
+        "kind": "application",
+        "python": "3.14",
+        "title": "Conspectus",
+        "version": "0.2.2"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "conspectus-v0.2.2",
+      "asset": "conspectus-0.2.2-py314.labplugin",
+      "sha256": "f3ef5721e729cd39f5338942b0b55fc1c8fe0ce8fd680e9e9b4c58f59208466d",
+      "size": 8835
+    },
+    {
+      "manifest": {
+        "api_version": 2,
+        "format": 1,
+        "id": "imaginari",
+        "kind": "application",
+        "python": "3.14",
+        "title": "Imaginari",
+        "version": "0.2.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "imaginari-v0.2.0",
+      "asset": "imaginari-0.2.0-py314.labplugin",
+      "sha256": "427ec0ccc585f25b90ca343d0d42cb6cccf8f08d54717a40cb1e3202de994904",
+      "size": 16525682
+    },
+    {
+      "manifest": {
+        "api_version": 1,
+        "format": 1,
+        "id": "mfem",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "MFEM",
+        "version": "0.2.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "mfem-v0.2.0",
+      "asset": "mfem-0.2.0-py314.labplugin",
+      "sha256": "891fb631ffd872474774f4610e8bbc0dfafd51385b08441a2d61e37d3bbcb46f",
+      "size": 54830
+    },
+    {
+      "manifest": {
+        "api_version": 1,
+        "format": 1,
+        "id": "moose",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "MOOSE",
+        "version": "0.2.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "moose-v0.2.0",
+      "asset": "moose-0.2.0-py314.labplugin",
+      "sha256": "9e846f6f0a040aa3d265344561acdb2caf74fcebe5cc6a7c9a6e427c88a01289",
+      "size": 32653
+    },
+    {
+      "manifest": {
+        "api_version": 2,
+        "format": 1,
+        "id": "operis",
+        "kind": "application",
+        "python": "3.14",
+        "title": "Operis",
+        "version": "0.2.7"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "operis-v0.2.7",
+      "asset": "operis-0.2.7-py314.labplugin",
+      "sha256": "fa935cda38ee631662e453e95b29e3f7347326b777860c53f891798f5fcb3014",
+      "size": 83279
+    },
+    {
+      "manifest": {
+        "api_version": 1,
+        "format": 1,
+        "id": "oscillator",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "Oscillator",
+        "version": "0.1.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "oscillator-v0.1.0",
+      "asset": "oscillator-0.1.0-py314.labplugin",
+      "sha256": "57f2a690d7fb06b7cc1cc23c2adda641392461241477b3e95064c2444fa35038",
+      "size": 214291
+    },
+    {
+      "manifest": {
+        "api_version": 1,
+        "format": 1,
+        "id": "phasta",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "PHASTA",
+        "version": "0.2.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "phasta-v0.2.0",
+      "asset": "phasta-0.2.0-py314.labplugin",
+      "sha256": "4de16433fbc33978639840200e80a244824e6fe1aa579ed212b5c14586d6bdeb",
+      "size": 83288
+    },
+    {
+      "manifest": {
+        "api_version": 1,
+        "format": 1,
+        "id": "stratus",
+        "kind": "application",
+        "python": "3.14",
+        "title": "Stratus",
+        "version": "0.3.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "stratus-v0.3.0",
+      "asset": "stratus-0.3.0-py314.labplugin",
+      "sha256": "0fead9d9692a09e5650bb79386664fff0540a1f604abff9322fde8e5e302e1a4",
+      "size": 95318
+    },
+    {
+      "manifest": {
+        "api_version": 3,
+        "format": 1,
+        "id": "vti",
+        "kind": "application",
+        "python": "3.14",
+        "runtimes": [
+          {
+            "files": {
+              "vtk-methods.json": {
+                "sha256": "cad9fad347c514105cb4c490b21088abb4bfb0b19582f6d5a32f26750e507e36",
+                "size": 1601719
+              },
+              "vtkWebAssembly.mjs": {
+                "sha256": "5ea95b0c00f67c9d8de03ddab38b4b31b25a9edc68a455b8c71751bdfa1e319d",
+                "size": 279297
+              },
+              "vtkWebAssembly.wasm": {
+                "sha256": "4a5b9c1151feda2c6cc5eaed671cb5b3e76a029db76bc0722e4c8cfbd5b7baf2",
+                "size": 86560061
+              }
+            },
+            "id": "vtk_wasm",
+            "sha256": "0adf244581c728902058356cfe3e19ad2a1353f770e789b311cdf2737b42ae28",
+            "size": 13042621,
+            "url": "https://github.com/Kitware/laboratorium-plugins/releases/download/v0.1.0/vtk-wasm-c20df9cb.zip"
+          }
+        ],
+        "title": "VTI image viewer",
+        "version": "0.2.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "vti-v0.2.0",
+      "asset": "vti-0.2.0-py314.labplugin",
+      "sha256": "ee2951653ca5bf58d55ba6042db4e4d04cb1a7b0f5de8f4cbd77d520b9aec00c",
+      "size": 72171
+    },
+    {
+      "manifest": {
+        "api_version": 3,
+        "format": 1,
+        "id": "vtp",
+        "kind": "application",
+        "python": "3.14",
+        "runtimes": [
+          {
+            "files": {
+              "vtk-methods.json": {
+                "sha256": "cad9fad347c514105cb4c490b21088abb4bfb0b19582f6d5a32f26750e507e36",
+                "size": 1601719
+              },
+              "vtkWebAssembly.mjs": {
+                "sha256": "5ea95b0c00f67c9d8de03ddab38b4b31b25a9edc68a455b8c71751bdfa1e319d",
+                "size": 279297
+              },
+              "vtkWebAssembly.wasm": {
+                "sha256": "4a5b9c1151feda2c6cc5eaed671cb5b3e76a029db76bc0722e4c8cfbd5b7baf2",
+                "size": 86560061
+              }
+            },
+            "id": "vtk_wasm",
+            "sha256": "0adf244581c728902058356cfe3e19ad2a1353f770e789b311cdf2737b42ae28",
+            "size": 13042621,
+            "url": "https://github.com/Kitware/laboratorium-plugins/releases/download/v0.1.0/vtk-wasm-c20df9cb.zip"
+          }
+        ],
+        "title": "VTP PolyData viewer",
+        "version": "0.2.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "vtp-v0.2.0",
+      "asset": "vtp-0.2.0-py314.labplugin",
+      "sha256": "9b258dc31b5e16bfac9b409921d0673addf77511e55c04e4c4e350d73b1fa491",
+      "size": 103955
+    }
+  ]
+}
