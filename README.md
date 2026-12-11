@@ -37,9 +37,11 @@ Review the plugin and its download, confirm trust, then restart Laboratorium.
 - **Imaginari** uses a compatible local ParaView installation. Set
   `IMAGINARI_PARAVIEW` and `IMAGINARI_WORKER_SITE` to the installation and
   matching worker dependencies before launching Laboratorium.
-- **VTP and VTI** use a shared, checksum-pinned VTK WebAssembly runtime.
-  Laboratorium downloads it during installation and reuses its verified cache.
-  [VTK WebAssembly runtime](https://github.com/Kitware/laboratorium-plugins/releases/tag/vtk-wasm-c20df9cb)
+- **VTP and VTI** each have a tested VTK.wasm build selected in the catalog.
+  Laboratorium downloads it directly from Kitware and verifies it at installation.
+  Viewers selecting the same build share one cached download and work offline.
+  Update the catalog entry to change the runtime independently of the plugin release.
+  [Kitware VTK.wasm builds](https://kitware.github.io/vtk-wasm/news.html)
 - **Operis** presents scenarios, sweeps, runs, and recorded outputs. The Operis
   application owns cluster execution, recovery, and remote workspace cleanup.
 - **Scientific readers** validate and present captured inputs and package
