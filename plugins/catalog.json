@@ -9,13 +9,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "AMReX",
-        "version": "0.2.1"
+        "version": "0.2.2"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "amrex-v0.2.1",
-      "asset": "amrex-0.2.1-py314.labplugin",
-      "sha256": "e03c7a8fef44fd1382c7f65a6e0f8654ead47293917a865cc991f4c574e5112f",
-      "size": 40062
+      "tag": "amrex-v0.2.2",
+      "asset": "amrex-0.2.2-py314.labplugin",
+      "sha256": "76c160ac42386aca9c054ec5d24155a4cb9cbf3545ec8b3a3dba793d0801a462",
+      "size": 40455
     },
     {
       "manifest": {
@@ -25,13 +25,13 @@
         "kind": "application",
         "python": "3.14",
         "title": "Auctoris",
-        "version": "0.2.8"
+        "version": "0.2.9"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "auctoris-v0.2.8",
-      "asset": "auctoris-0.2.8-py314.labplugin",
-      "sha256": "a148e40ff801e7bbc07deae3660ea426d77aa3663ed62e9a57b7a13b9f688152",
-      "size": 64324
+      "tag": "auctoris-v0.2.9",
+      "asset": "auctoris-0.2.9-py314.labplugin",
+      "sha256": "815a1a697d24d438d9d1462386f2e88c36dbf97076695a6cbb395a61b705b849",
+      "size": 66476
     },
     {
       "manifest": {
@@ -41,13 +41,13 @@
         "kind": "application",
         "python": "3.14",
         "title": "Cinema",
-        "version": "0.2.1"
+        "version": "0.2.2"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "cinema-v0.2.1",
-      "asset": "cinema-0.2.1-py314.labplugin",
-      "sha256": "083841df749d4e856d6328b22e49a3e5b084438675bef984230783f458fcd358",
-      "size": 155047
+      "tag": "cinema-v0.2.2",
+      "asset": "cinema-0.2.2-py314.labplugin",
+      "sha256": "7664c7980f1774bef46eceae4c0e9169120e220f8cbc3044efecff3531778462",
+      "size": 155048
     },
     {
       "manifest": {
@@ -57,13 +57,13 @@
         "kind": "application",
         "python": "3.14",
         "title": "Conspectus",
-        "version": "0.2.3"
+        "version": "0.2.4"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "conspectus-v0.2.3",
-      "asset": "conspectus-0.2.3-py314.labplugin",
-      "sha256": "2ba6ec59d7d52b0e3f73bb529e892594943e86f39595cc024f4bfba2d759654e",
-      "size": 11347
+      "tag": "conspectus-v0.2.4",
+      "asset": "conspectus-0.2.4-py314.labplugin",
+      "sha256": "508c6ffc202e7eece0a624c1094911e0afffba47a37cb1cd426224e3144bed67",
+      "size": 11344
     },
     {
       "manifest": {
@@ -73,13 +73,13 @@
         "kind": "application",
         "python": "3.14",
         "title": "Imaginari",
-        "version": "0.2.2"
+        "version": "0.2.3"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "imaginari-v0.2.2",
-      "asset": "imaginari-0.2.2-py314.labplugin",
-      "sha256": "c545010bf9e9a95354e2dbb2501f624234045d246d55e3174fe8c48bf48c876b",
-      "size": 16545483
+      "tag": "imaginari-v0.2.3",
+      "asset": "imaginari-0.2.3-py314.labplugin",
+      "sha256": "d67e18f36f20f5546cc8aef106fe527164bf47346ed32f3e4a80ae5f955035e5",
+      "size": 16493685
     },
     {
       "manifest": {
@@ -89,13 +89,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "MFEM",
-        "version": "0.2.1"
+        "version": "0.2.2"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "mfem-v0.2.1",
-      "asset": "mfem-0.2.1-py314.labplugin",
-      "sha256": "12f1f9f9ffb478e8cde7a9bbcb3ce3f8ba1381efff6d10b4ff3ee06101656fb3",
-      "size": 57809
+      "tag": "mfem-v0.2.2",
+      "asset": "mfem-0.2.2-py314.labplugin",
+      "sha256": "243ba6e9b028dd704aa6c672a40ce9dd2065a1191a1077af719e4dc2ba77527a",
+      "size": 58205
     },
     {
       "manifest": {
@@ -105,13 +105,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "MOOSE",
-        "version": "0.2.1"
+        "version": "0.2.2"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "moose-v0.2.1",
-      "asset": "moose-0.2.1-py314.labplugin",
-      "sha256": "9593ed3e0af08142001a7ce52db093373dcbc6b14020e01383546a6d32aea23b",
-      "size": 35610
+      "tag": "moose-v0.2.2",
+      "asset": "moose-0.2.2-py314.labplugin",
+      "sha256": "6e98abd292024a0f8811a7439e48affbbfe991c9a4f66949ccd52499134a5e97",
+      "size": 36011
     },
     {
       "manifest": {
@@ -121,13 +121,13 @@
         "kind": "application",
         "python": "3.14",
         "title": "Operis",
-        "version": "0.2.8"
+        "version": "0.2.9"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "operis-v0.2.8",
-      "asset": "operis-0.2.8-py314.labplugin",
-      "sha256": "fa5f4379b90498ae3b910c722ff2bb5f5033cdfad91c0934ec9ad3d5fb138bc5",
-      "size": 28414
+      "tag": "operis-v0.2.9",
+      "asset": "operis-0.2.9-py314.labplugin",
+      "sha256": "4d856af108717d19ef9d254b486f1a3617551132bba5473ef3c6cccef5725059",
+      "size": 33321
     },
     {
       "manifest": {
@@ -137,13 +137,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Oscillator",
-        "version": "0.1.1"
+        "version": "0.1.2"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "oscillator-v0.1.1",
-      "asset": "oscillator-0.1.1-py314.labplugin",
-      "sha256": "e39cb502f0b79c9a2fc36f5a3b838acb81f54abe0637865b29eb91906ed80afe",
-      "size": 217237
+      "tag": "oscillator-v0.1.2",
+      "asset": "oscillator-0.1.2-py314.labplugin",
+      "sha256": "7f5b43b94a463db38ffc6f1df0ee951ab97612e6b1d0d363215fdbaca2dae52d",
+      "size": 217606
     },
     {
       "manifest": {
@@ -153,13 +153,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "PHASTA",
-        "version": "0.2.1"
+        "version": "0.2.2"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "phasta-v0.2.1",
-      "asset": "phasta-0.2.1-py314.labplugin",
-      "sha256": "1546c3831d442f01ea9ee73040efca7df6d597a122f1bae945ec532a8202056e",
-      "size": 86263
+      "tag": "phasta-v0.2.2",
+      "asset": "phasta-0.2.2-py314.labplugin",
+      "sha256": "5d47d007c16cd14a5f2425f6075473eb06f64af883cacd8709a4e029fe6540a7",
+      "size": 86658
     },
     {
       "manifest": {
@@ -169,13 +169,13 @@
         "kind": "application",
         "python": "3.14",
         "title": "Stratus",
-        "version": "0.3.1"
+        "version": "0.3.2"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "stratus-v0.3.1",
-      "asset": "stratus-0.3.1-py314.labplugin",
-      "sha256": "3f200ce7078c59e204c53344403065b73f24adcbd49812ae07b2e3b7706ec350",
-      "size": 97849
+      "tag": "stratus-v0.3.2",
+      "asset": "stratus-0.3.2-py314.labplugin",
+      "sha256": "3f95f55df1e48e0275cbfa70505a4dace5c5b356a2752735859d8af921a79b92",
+      "size": 98059
     },
     {
       "manifest": {
@@ -186,34 +186,18 @@
         "python": "3.14",
         "runtimes": [
           {
-            "files": {
-              "vtk-methods.json": {
-                "sha256": "cad9fad347c514105cb4c490b21088abb4bfb0b19582f6d5a32f26750e507e36",
-                "size": 1601719
-              },
-              "vtkWebAssembly.mjs": {
-                "sha256": "5ea95b0c00f67c9d8de03ddab38b4b31b25a9edc68a455b8c71751bdfa1e319d",
-                "size": 279297
-              },
-              "vtkWebAssembly.wasm": {
-                "sha256": "4a5b9c1151feda2c6cc5eaed671cb5b3e76a029db76bc0722e4c8cfbd5b7baf2",
-                "size": 86560061
-              }
-            },
-            "id": "vtk_wasm",
-            "sha256": "0adf244581c728902058356cfe3e19ad2a1353f770e789b311cdf2737b42ae28",
-            "size": 13042621,
-            "url": "https://github.com/Kitware/laboratorium-plugins/releases/download/vtk-wasm-c20df9cb/vtk-wasm-c20df9cb.zip"
+            "api": "vtk-wasm-standalone-v3",
+            "id": "vtk_wasm"
           }
         ],
         "title": "VTI image viewer",
-        "version": "0.2.2"
+        "version": "0.2.3"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "vti-v0.2.2",
-      "asset": "vti-0.2.2-py314.labplugin",
-      "sha256": "59e6c16ec15380ef7559e6ca93fde1432a77ff1e1e71db7563e52ef2fb977fac",
-      "size": 74536,
+      "tag": "vti-v0.2.3",
+      "asset": "vti-0.2.3-py314.labplugin",
+      "sha256": "897b09229f14597748dc8e5246887ad801e331d98a8e65eca1ddabebcba4c573",
+      "size": 74273,
       "runtimes": [
         {
           "files": {
@@ -248,34 +232,18 @@
         "python": "3.14",
         "runtimes": [
           {
-            "files": {
-              "vtk-methods.json": {
-                "sha256": "cad9fad347c514105cb4c490b21088abb4bfb0b19582f6d5a32f26750e507e36",
-                "size": 1601719
-              },
-              "vtkWebAssembly.mjs": {
-                "sha256": "5ea95b0c00f67c9d8de03ddab38b4b31b25a9edc68a455b8c71751bdfa1e319d",
-                "size": 279297
-              },
-              "vtkWebAssembly.wasm": {
-                "sha256": "4a5b9c1151feda2c6cc5eaed671cb5b3e76a029db76bc0722e4c8cfbd5b7baf2",
-                "size": 86560061
-              }
-            },
-            "id": "vtk_wasm",
-            "sha256": "0adf244581c728902058356cfe3e19ad2a1353f770e789b311cdf2737b42ae28",
-            "size": 13042621,
-            "url": "https://github.com/Kitware/laboratorium-plugins/releases/download/vtk-wasm-c20df9cb/vtk-wasm-c20df9cb.zip"
+            "api": "vtk-wasm-standalone-v3",
+            "id": "vtk_wasm"
           }
         ],
         "title": "VTP PolyData viewer",
-        "version": "0.2.2"
+        "version": "0.2.3"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "vtp-v0.2.2",
-      "asset": "vtp-0.2.2-py314.labplugin",
-      "sha256": "73892248645d9823f9ba41ddeeeac09ee70b23452ab2117d9ff84f7e5cf431b7",
-      "size": 106318,
+      "tag": "vtp-v0.2.3",
+      "asset": "vtp-0.2.3-py314.labplugin",
+      "sha256": "d607a717595451e6419f8649474062a1b659e9983a0571078ba80d0d3ead387d",
+      "size": 106088,
       "runtimes": [
         {
           "files": {

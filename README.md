@@ -9,28 +9,29 @@ Each plugin has its own release. The distribution repository has no version.
 The current plugin releases bundle linked OKF 0.2 Knowledge covering each
 plugin’s capabilities, workflows, user interface, and backend. The archives
 target Python 3.14 and require a Laboratorium build with the current plugin SDK.
+The published Laboratorium v0.1.1 build cannot load these archives.
 Each release includes its checksum and validation evidence. [Plugin catalog](plugins/catalog.json)
 
 | Plugin | Current release | Archive |
 | --- | --- | --- |
-| AMReX | [0.2.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/amrex-v0.2.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/amrex-v0.2.1/amrex-0.2.1-py314.labplugin) |
-| Auctoris | [0.2.8](https://github.com/Kitware/laboratorium-plugins/releases/tag/auctoris-v0.2.8) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/auctoris-v0.2.8/auctoris-0.2.8-py314.labplugin) |
-| Cinema | [0.2.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/cinema-v0.2.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/cinema-v0.2.1/cinema-0.2.1-py314.labplugin) |
-| Conspectus | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/conspectus-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/conspectus-v0.2.3/conspectus-0.2.3-py314.labplugin) |
-| Imaginari | [0.2.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/imaginari-v0.2.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/imaginari-v0.2.2/imaginari-0.2.2-py314.labplugin) |
-| MFEM | [0.2.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/mfem-v0.2.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/mfem-v0.2.1/mfem-0.2.1-py314.labplugin) |
-| MOOSE | [0.2.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/moose-v0.2.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/moose-v0.2.1/moose-0.2.1-py314.labplugin) |
-| Operis | [0.2.8](https://github.com/Kitware/laboratorium-plugins/releases/tag/operis-v0.2.8) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/operis-v0.2.8/operis-0.2.8-py314.labplugin) |
-| Oscillator | [0.1.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/oscillator-v0.1.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/oscillator-v0.1.1/oscillator-0.1.1-py314.labplugin) |
-| PHASTA | [0.2.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/phasta-v0.2.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/phasta-v0.2.1/phasta-0.2.1-py314.labplugin) |
-| Stratus | [0.3.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/stratus-v0.3.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/stratus-v0.3.1/stratus-0.3.1-py314.labplugin) |
-| VTI image viewer | [0.2.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/vti-v0.2.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vti-v0.2.2/vti-0.2.2-py314.labplugin) |
-| VTP PolyData viewer | [0.2.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/vtp-v0.2.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vtp-v0.2.2/vtp-0.2.2-py314.labplugin) |
+| AMReX | [0.2.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/amrex-v0.2.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/amrex-v0.2.2/amrex-0.2.2-py314.labplugin) |
+| Auctoris | [0.2.9](https://github.com/Kitware/laboratorium-plugins/releases/tag/auctoris-v0.2.9) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/auctoris-v0.2.9/auctoris-0.2.9-py314.labplugin) |
+| Cinema | [0.2.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/cinema-v0.2.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/cinema-v0.2.2/cinema-0.2.2-py314.labplugin) |
+| Conspectus | [0.2.4](https://github.com/Kitware/laboratorium-plugins/releases/tag/conspectus-v0.2.4) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/conspectus-v0.2.4/conspectus-0.2.4-py314.labplugin) |
+| Imaginari | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/imaginari-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/imaginari-v0.2.3/imaginari-0.2.3-py314.labplugin) |
+| MFEM | [0.2.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/mfem-v0.2.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/mfem-v0.2.2/mfem-0.2.2-py314.labplugin) |
+| MOOSE | [0.2.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/moose-v0.2.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/moose-v0.2.2/moose-0.2.2-py314.labplugin) |
+| Operis | [0.2.9](https://github.com/Kitware/laboratorium-plugins/releases/tag/operis-v0.2.9) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/operis-v0.2.9/operis-0.2.9-py314.labplugin) |
+| Oscillator | [0.1.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/oscillator-v0.1.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/oscillator-v0.1.2/oscillator-0.1.2-py314.labplugin) |
+| PHASTA | [0.2.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/phasta-v0.2.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/phasta-v0.2.2/phasta-0.2.2-py314.labplugin) |
+| Stratus | [0.3.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/stratus-v0.3.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/stratus-v0.3.2/stratus-0.3.2-py314.labplugin) |
+| VTI image viewer | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/vti-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vti-v0.2.3/vti-0.2.3-py314.labplugin) |
+| VTP PolyData viewer | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/vtp-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vtp-v0.2.3/vtp-0.2.3-py314.labplugin) |
 
 ## Install
 
 Open **Plugins → Find plugins** and select the default Laboratorium catalog.
-Review the plugin and its download, confirm trust, then restart Laboratorium.
+Review the plugin and its download, then confirm trust. Plugins activate in the running application. Use the plugin update prompt to review and install a newer archive.
 
 ## Runtime requirements
 
