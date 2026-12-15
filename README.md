@@ -25,7 +25,7 @@ Each release includes its checksum and validation evidence. [Plugin catalog](plu
 | Oscillator | [0.1.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/oscillator-v0.1.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/oscillator-v0.1.2/oscillator-0.1.2-py314.labplugin) |
 | PHASTA | [0.2.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/phasta-v0.2.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/phasta-v0.2.2/phasta-0.2.2-py314.labplugin) |
 | Stratus | [0.3.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/stratus-v0.3.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/stratus-v0.3.2/stratus-0.3.2-py314.labplugin) |
-| Volume data | [0.3.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/volume-v0.3.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/volume-v0.3.2/volume-0.3.2-py314.labplugin) |
+| Volume data | [0.3.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/volume-v0.3.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/volume-v0.3.3/volume-0.3.3-py314.labplugin) |
 | VTI image viewer | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/vti-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vti-v0.2.3/vti-0.2.3-py314.labplugin) |
 | VTP PolyData viewer | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/vtp-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vtp-v0.2.3/vtp-0.2.3-py314.labplugin) |
 
