@@ -209,13 +209,13 @@
           }
         ],
         "title": "Volume data",
-        "version": "0.3.0"
+        "version": "0.3.1"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "volume-v0.3.0",
-      "asset": "volume-0.3.0-py314.labplugin",
-      "sha256": "6ea0638317e9f0e65da8e4066438ab3effe23d2d91e643b3893b43a94bea4d47",
-      "size": 182387,
+      "tag": "volume-v0.3.1",
+      "asset": "volume-0.3.1-py314.labplugin",
+      "sha256": "39b129dc9ec5e7082b896dca5df00de9fa7dcf11aab487c6bc20b4b4bf046cdd",
+      "size": 253615,
       "runtimes": [
         {
           "files": {
