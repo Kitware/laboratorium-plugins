@@ -25,6 +25,7 @@ Each release includes its checksum and validation evidence. [Plugin catalog](plu
 | Oscillator | [0.1.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/oscillator-v0.1.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/oscillator-v0.1.2/oscillator-0.1.2-py314.labplugin) |
 | PHASTA | [0.2.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/phasta-v0.2.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/phasta-v0.2.2/phasta-0.2.2-py314.labplugin) |
 | Stratus | [0.3.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/stratus-v0.3.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/stratus-v0.3.2/stratus-0.3.2-py314.labplugin) |
+| Volume data | [0.1.0](https://github.com/Kitware/laboratorium-plugins/releases/tag/volume-v0.1.0) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/volume-v0.1.0/volume-0.1.0-py314.labplugin) |
 | VTI image viewer | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/vti-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vti-v0.2.3/vti-0.2.3-py314.labplugin) |
 | VTP PolyData viewer | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/vtp-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vtp-v0.2.3/vtp-0.2.3-py314.labplugin) |
 
@@ -38,7 +39,8 @@ Review the plugin and its download, then confirm trust. Plugins activate in the 
 - **Imaginari** uses a compatible local ParaView installation. Set
   `IMAGINARI_PARAVIEW` and `IMAGINARI_WORKER_SITE` to the installation and
   matching worker dependencies before launching Laboratorium.
-- **VTP and VTI** each have a tested VTK.wasm build selected in the catalog.
+- **Volume data** requires the manual intake SDK and scientific viewer support added after Laboratorium 0.4.0. It registers MetaImage, raw-encoded NRRD and headerless RAW volumes.
+- **Volume data, VTP and VTI** each have a tested VTK.wasm build selected in the catalog.
   Laboratorium downloads it directly from Kitware and verifies it at installation.
   Viewers selecting the same build share one cached download and work offline.
   Update the catalog entry to change the runtime independently of the plugin release.
