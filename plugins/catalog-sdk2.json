@@ -163,6 +163,22 @@
     },
     {
       "manifest": {
+        "api_version": 2,
+        "format": 1,
+        "id": "paper",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "Paper",
+        "version": "0.1.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "paper-v0.1.0",
+      "asset": "paper-0.1.0-py314.labplugin",
+      "size": 2737846,
+      "sha256": "f1de9ece260b5886764b5b693ca9b8627510cc3c29efb5a29ab46fe8c4957295"
+    },
+    {
+      "manifest": {
         "api_version": 1,
         "format": 1,
         "id": "stratus",
