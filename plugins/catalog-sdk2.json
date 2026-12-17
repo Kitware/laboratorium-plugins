@@ -169,13 +169,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Paper",
-        "version": "0.1.2"
+        "version": "0.2.0"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "paper-v0.1.2",
-      "asset": "paper-0.1.2-py314.labplugin",
-      "size": 2781106,
-      "sha256": "f274bdede69eae8c2d1d6771572f945fe1e799f02fd8563502ec82fa01e47c0b"
+      "tag": "paper-v0.2.0",
+      "asset": "paper-0.2.0-py314.labplugin",
+      "size": 2850492,
+      "sha256": "c30f51a3f72baeb090f7efa5d50590d2b0c4f48a5861f83cc62a4a70191ded60"
     },
     {
       "manifest": {
