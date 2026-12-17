@@ -217,13 +217,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Proposal",
-        "version": "0.1.1"
+        "version": "0.1.2"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "proposal-v0.1.1",
-      "asset": "proposal-0.1.1-py314.labplugin",
-      "size": 2829086,
-      "sha256": "72a10dbe4c8218e776d0f1dc7be3a24b80f9524a47fc1164f75690028d5d65f2"
+      "tag": "proposal-v0.1.2",
+      "asset": "proposal-0.1.2-py314.labplugin",
+      "size": 2856872,
+      "sha256": "d0580d720e989b2de0507f64717cde907215a92e10525ba0debfc71978e00610"
     },
     {
       "manifest": {
