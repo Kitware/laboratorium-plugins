@@ -133,6 +133,22 @@
       "manifest": {
         "api_version": 2,
         "format": 1,
+        "id": "movie",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "Movie",
+        "version": "0.1.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "movie-v0.1.0",
+      "asset": "movie-0.1.0-py314.labplugin",
+      "size": 180096,
+      "sha256": "668351f14e160825644a2206c68b84e1416fbdf0f5b044513690e9349e652a5c"
+    },
+    {
+      "manifest": {
+        "api_version": 2,
+        "format": 1,
         "id": "operis",
         "kind": "application",
         "python": "3.14",
