@@ -211,6 +211,22 @@
     },
     {
       "manifest": {
+        "api_version": 2,
+        "format": 1,
+        "id": "proposal",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "Proposal",
+        "version": "0.1.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "proposal-v0.1.0",
+      "asset": "proposal-0.1.0-py314.labplugin",
+      "size": 2777529,
+      "sha256": "32a67a0f500dd09f0f943de15bcb94f25931292f18e825bf9354447a9f57d16a"
+    },
+    {
+      "manifest": {
         "api_version": 1,
         "format": 1,
         "id": "stratus",
