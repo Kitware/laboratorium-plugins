@@ -227,6 +227,22 @@
     },
     {
       "manifest": {
+        "api_version": 2,
+        "format": 1,
+        "id": "slides",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "Slides",
+        "version": "0.1.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "slides-v0.1.0",
+      "asset": "slides-0.1.0-py314.labplugin",
+      "size": 178378,
+      "sha256": "7e0c46cf435425dd6c3902fb9839b917a01b0b94014ac297a529a75f13a9b92b"
+    },
+    {
+      "manifest": {
         "api_version": 1,
         "format": 1,
         "id": "stratus",
