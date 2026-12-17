@@ -28,7 +28,7 @@ archive checksum and validation scope.
 | PHASTA | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/phasta-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/phasta-v0.2.3/phasta-0.2.3-py314.labplugin) |
 | Paper | [0.1.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/paper-v0.1.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/paper-v0.1.2/paper-0.1.2-py314.labplugin) |
 | Stratus | [0.3.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/stratus-v0.3.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/stratus-v0.3.3/stratus-0.3.3-py314.labplugin) |
-| Volume data | [0.9.0](https://github.com/Kitware/laboratorium-plugins/releases/tag/volume-v0.9.0) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/volume-v0.9.0/volume-0.9.0-py314.labplugin) |
+| Volume data | [0.9.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/volume-v0.9.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/volume-v0.9.1/volume-0.9.1-py314.labplugin) |
 | VTI image viewer | [0.2.4](https://github.com/Kitware/laboratorium-plugins/releases/tag/vti-v0.2.4) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vti-v0.2.4/vti-0.2.4-py314.labplugin) |
 | VTP PolyData viewer | [0.2.4](https://github.com/Kitware/laboratorium-plugins/releases/tag/vtp-v0.2.4) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vtp-v0.2.4/vtp-0.2.4-py314.labplugin) |
 
