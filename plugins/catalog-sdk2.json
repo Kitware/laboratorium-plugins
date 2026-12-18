@@ -201,13 +201,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Paper",
-        "version": "0.2.2"
+        "version": "0.2.3"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "paper-v0.2.2",
-      "asset": "paper-0.2.2-py314.labplugin",
-      "size": 2861388,
-      "sha256": "a88d110301bfa53f17a06f1fdbe8aa2c2ba4f37fce9020f6a1135a0d1446fcc4"
+      "tag": "paper-v0.2.3",
+      "asset": "paper-0.2.3-py314.labplugin",
+      "size": 2861626,
+      "sha256": "53f4cbeb9f12a2c674f6130a0a95458626a19a37c297415bc27b94e7b6114620"
     },
     {
       "manifest": {
@@ -217,13 +217,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Proposal",
-        "version": "0.1.3"
+        "version": "0.1.4"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "proposal-v0.1.3",
-      "asset": "proposal-0.1.3-py314.labplugin",
-      "size": 2860979,
-      "sha256": "dff220a99c7ffa7b9eeaf6d4ef7bfb54dcaae4eb26097461034a9513c08bcbf1"
+      "tag": "proposal-v0.1.4",
+      "asset": "proposal-0.1.4-py314.labplugin",
+      "size": 2861283,
+      "sha256": "c77789ab3e33c10b349b83ce88fd599e6a83af68565baac88a709b436be26255"
     },
     {
       "manifest": {
@@ -233,13 +233,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Report",
-        "version": "0.1.0"
+        "version": "0.1.1"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "report-v0.1.0",
-      "asset": "report-0.1.0-py314.labplugin",
-      "size": 2798089,
-      "sha256": "1f274c71fac6d0e13efa39c0b9a0569743ffacc170ea4d05a675ea3f87001347"
+      "tag": "report-v0.1.1",
+      "asset": "report-0.1.1-py314.labplugin",
+      "size": 2798368,
+      "sha256": "0db163d4b27ad5a53a4faa7992a1fba2d1858508e3653d45fbd99bb237d7dafc"
     },
     {
       "manifest": {
@@ -249,13 +249,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Slides",
-        "version": "0.1.0"
+        "version": "0.1.1"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "slides-v0.1.0",
-      "asset": "slides-0.1.0-py314.labplugin",
-      "size": 178378,
-      "sha256": "7e0c46cf435425dd6c3902fb9839b917a01b0b94014ac297a529a75f13a9b92b"
+      "tag": "slides-v0.1.1",
+      "asset": "slides-0.1.1-py314.labplugin",
+      "size": 178930,
+      "sha256": "cce836e6e959bfa724d8da344e9b1f2b0c484c8c10becde9cf9e889e1c72302e"
     },
     {
       "manifest": {
