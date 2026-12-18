@@ -233,13 +233,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Report",
-        "version": "0.1.1"
+        "version": "0.1.2"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "report-v0.1.1",
-      "asset": "report-0.1.1-py314.labplugin",
-      "size": 2798368,
-      "sha256": "0db163d4b27ad5a53a4faa7992a1fba2d1858508e3653d45fbd99bb237d7dafc"
+      "tag": "report-v0.1.2",
+      "asset": "report-0.1.2-py314.labplugin",
+      "size": 2799576,
+      "sha256": "108ef23458f449a00c3474c0cfaf559ebede13467a4161c85167066bc132bd54"
     },
     {
       "manifest": {
