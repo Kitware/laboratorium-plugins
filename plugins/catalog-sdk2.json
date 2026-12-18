@@ -229,6 +229,22 @@
       "manifest": {
         "api_version": 2,
         "format": 1,
+        "id": "report",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "Report",
+        "version": "0.1.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "report-v0.1.0",
+      "asset": "report-0.1.0-py314.labplugin",
+      "size": 2798089,
+      "sha256": "1f274c71fac6d0e13efa39c0b9a0569743ffacc170ea4d05a675ea3f87001347"
+    },
+    {
+      "manifest": {
+        "api_version": 2,
+        "format": 1,
         "id": "slides",
         "kind": "scientific",
         "python": "3.14",
