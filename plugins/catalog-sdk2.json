@@ -73,13 +73,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Image",
-        "version": "0.1.0"
+        "version": "0.1.1"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "image-v0.1.0",
-      "asset": "image-0.1.0-py314.labplugin",
-      "size": 120809,
-      "sha256": "dab1da7807775e1589f95b532b9a79cce0d68949420c464d80dc321b0b52faed"
+      "tag": "image-v0.1.1",
+      "asset": "image-0.1.1-py314.labplugin",
+      "size": 129376,
+      "sha256": "8ecea0f0efae1f52823ece0b4aeff69aa855b8199aab2032b797589e50ebfc81"
     },
     {
       "manifest": {
