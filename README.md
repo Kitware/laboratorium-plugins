@@ -35,7 +35,7 @@ archive checksum and validation scope.
 | Report | [0.1.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/report-v0.1.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/report-v0.1.3/report-0.1.3-py314.labplugin) |
 | Slides | [0.1.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/slides-v0.1.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/slides-v0.1.1/slides-0.1.1-py314.labplugin) |
 | Stratus | [0.3.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/stratus-v0.3.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/stratus-v0.3.3/stratus-0.3.3-py314.labplugin) |
-| Volume data | [0.9.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/volume-v0.9.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/volume-v0.9.2/volume-0.9.2-py314.labplugin) |
+| Volume | [0.9.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/volume-v0.9.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/volume-v0.9.3/volume-0.9.3-py314.labplugin) |
 | VTI image viewer | [0.2.4](https://github.com/Kitware/laboratorium-plugins/releases/tag/vti-v0.2.4) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vti-v0.2.4/vti-0.2.4-py314.labplugin) |
 | VTP PolyData viewer | [0.2.4](https://github.com/Kitware/laboratorium-plugins/releases/tag/vtp-v0.2.4) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vtp-v0.2.4/vtp-0.2.4-py314.labplugin) |
 
@@ -53,8 +53,8 @@ Review the plugin and its download, then confirm trust. Plugins activate in the 
   `IMAGINARI_PARAVIEW` and `IMAGINARI_WORKER_SITE` to the installation and
   matching worker dependencies before launching Laboratorium.
 - **Paper** imports a PDF and its BibTeX (.bib or .bibtex), RIS or Scholar CSV citation. Requires the updated host SDK with `pdf_preview` for local first-page rendering.
-- **Volume data** registers compatible TIFF stacks, OME-TIFF, BigTIFF, VTI, DICOM series, NIfTI-1, NumPy, DAT, BIN, RAW, MetaImage and NRRD grids as individual volumes, three RGB channels or time steps with matching dimensions and spacing. The viewer includes independent RGB transfer functions and time playback. Update and restart Laboratorium for RGB filename selectors, shared binary fields, TIFF intake, owner-only viewer routing and gzip NIfTI support. No separate VTI plugin is needed.
-- **Volume data, VTP and VTI** each have a tested VTK.wasm build selected in the catalog.
+- **Volume** registers compatible TIFF stacks, OME-TIFF, BigTIFF, VTI, DICOM series, NIfTI-1, NumPy, DAT, BIN, RAW, MetaImage and NRRD grids as individual volumes, three RGB channels or time steps with matching dimensions and spacing. The viewer includes independent RGB transfer functions and time playback. Update and restart Laboratorium for RGB filename selectors, shared binary fields, TIFF intake, owner-only viewer routing and gzip NIfTI support. No separate VTI plugin is needed.
+- **Volume, VTP and VTI** each have a tested VTK.wasm build selected in the catalog.
   Laboratorium downloads it directly from Kitware and verifies it at installation.
   Viewers selecting the same build share one cached download and work offline.
   Update the catalog entry to change the runtime independently of the plugin release.
