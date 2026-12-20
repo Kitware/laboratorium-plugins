@@ -20,6 +20,8 @@ archive checksum and validation scope.
 | Auctoris | [0.2.10](https://github.com/Kitware/laboratorium-plugins/releases/tag/auctoris-v0.2.10) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/auctoris-v0.2.10/auctoris-0.2.10-py314.labplugin) |
 | Cinema | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/cinema-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/cinema-v0.2.3/cinema-0.2.3-py314.labplugin) |
 | Conspectus | [0.2.5](https://github.com/Kitware/laboratorium-plugins/releases/tag/conspectus-v0.2.5) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/conspectus-v0.2.5/conspectus-0.2.5-py314.labplugin) |
+| Dataset | [0.1.0](https://github.com/Kitware/laboratorium-plugins/releases/tag/dataset-v0.1.0) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/dataset-v0.1.0/dataset-0.1.0-py314.labplugin) |
+| Files | [0.1.0](https://github.com/Kitware/laboratorium-plugins/releases/tag/files-v0.1.0) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/files-v0.1.0/files-0.1.0-py314.labplugin) |
 | Image | [0.1.1](https://github.com/Kitware/laboratorium-plugins/releases/tag/image-v0.1.1) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/image-v0.1.1/image-0.1.1-py314.labplugin) |
 | Imaginari | [0.2.4](https://github.com/Kitware/laboratorium-plugins/releases/tag/imaginari-v0.2.4) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/imaginari-v0.2.4/imaginari-0.2.4-py314.labplugin) |
 | MFEM | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/mfem-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/mfem-v0.2.3/mfem-0.2.3-py314.labplugin) |
@@ -43,6 +45,9 @@ Open **Plugins → Find plugins** and select the default Laboratorium catalog.
 Review the plugin and its download, then confirm trust. Plugins activate in the running application. Use the plugin update prompt to review and install a newer archive.
 
 ## Runtime requirements
+
+- **Dataset** and **Files** require an updated host with folder-tree intake support.
+  Choose Dataset for scientific data or Files for a general group of files.
 
 - **Imaginari** uses a compatible local ParaView installation. Set
   `IMAGINARI_PARAVIEW` and `IMAGINARI_WORKER_SITE` to the installation and
