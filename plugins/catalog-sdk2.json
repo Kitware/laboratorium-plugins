@@ -181,6 +181,22 @@
       "manifest": {
         "api_version": 2,
         "format": 1,
+        "id": "notebook",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "Notebook",
+        "version": "0.1.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "notebook-v0.1.0",
+      "asset": "notebook-0.1.0-py314.labplugin",
+      "size": 1095497,
+      "sha256": "ab2539a24894f58739975656866a1b8d38f4988c6b31664e3ac421951f1f90b4"
+    },
+    {
+      "manifest": {
+        "api_version": 2,
+        "format": 1,
         "id": "operis",
         "kind": "application",
         "python": "3.14",
@@ -211,6 +227,22 @@
     },
     {
       "manifest": {
+        "api_version": 2,
+        "format": 1,
+        "id": "paper",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "Paper",
+        "version": "0.2.4"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "paper-v0.2.4",
+      "asset": "paper-0.2.4-py314.labplugin",
+      "size": 2861748,
+      "sha256": "60f4078fa9713a6ae2b3e3edfdaa4d626c55faec19370dcd81bacbf249f94f5a"
+    },
+    {
+      "manifest": {
         "api_version": 1,
         "format": 1,
         "id": "phasta",
@@ -229,33 +261,17 @@
       "manifest": {
         "api_version": 2,
         "format": 1,
-        "id": "paper",
-        "kind": "scientific",
-        "python": "3.14",
-        "title": "Paper",
-        "version": "0.2.3"
-      },
-      "repository": "Kitware/laboratorium-plugins",
-      "tag": "paper-v0.2.3",
-      "asset": "paper-0.2.3-py314.labplugin",
-      "size": 2861626,
-      "sha256": "53f4cbeb9f12a2c674f6130a0a95458626a19a37c297415bc27b94e7b6114620"
-    },
-    {
-      "manifest": {
-        "api_version": 2,
-        "format": 1,
         "id": "proposal",
         "kind": "scientific",
         "python": "3.14",
         "title": "Proposal",
-        "version": "0.1.4"
+        "version": "0.1.5"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "proposal-v0.1.4",
-      "asset": "proposal-0.1.4-py314.labplugin",
-      "size": 2861283,
-      "sha256": "c77789ab3e33c10b349b83ce88fd599e6a83af68565baac88a709b436be26255"
+      "tag": "proposal-v0.1.5",
+      "asset": "proposal-0.1.5-py314.labplugin",
+      "size": 2861401,
+      "sha256": "062ae20733ae490af31efbb7e40ed015dbddf8e4e3d70228f3797ecc76983fde"
     },
     {
       "manifest": {
@@ -265,13 +281,29 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Report",
-        "version": "0.1.3"
+        "version": "0.1.4"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "report-v0.1.3",
-      "asset": "report-0.1.3-py314.labplugin",
-      "size": 2799679,
-      "sha256": "71a243bffd1c309ade037a1d3975d1ee31ffe1d4e467e571baf7798239fcb484"
+      "tag": "report-v0.1.4",
+      "asset": "report-0.1.4-py314.labplugin",
+      "size": 2799661,
+      "sha256": "fb5a7647421a20e17711b4ef0f4b341135a63cbc3d19ec4d731200bc7359d53c"
+    },
+    {
+      "manifest": {
+        "api_version": 2,
+        "format": 1,
+        "id": "script",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "Script",
+        "version": "0.1.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "script-v0.1.0",
+      "asset": "script-0.1.0-py314.labplugin",
+      "size": 26008,
+      "sha256": "336b1fac5bfda4b22e8ca3eb11ad1523d9d3d64bd8e31ad845bd7dacfe5fdfc4"
     },
     {
       "manifest": {
@@ -281,13 +313,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Slides",
-        "version": "0.1.1"
+        "version": "0.1.2"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "slides-v0.1.1",
-      "asset": "slides-0.1.1-py314.labplugin",
-      "size": 178930,
-      "sha256": "cce836e6e959bfa724d8da344e9b1f2b0c484c8c10becde9cf9e889e1c72302e"
+      "tag": "slides-v0.1.2",
+      "asset": "slides-0.1.2-py314.labplugin",
+      "size": 179035,
+      "sha256": "37af9e8b669abfc67353f2d85932558af34d05c72d66e0fd87551872e020d836"
     },
     {
       "manifest": {
@@ -304,6 +336,22 @@
       "asset": "stratus-0.3.3-py314.labplugin",
       "sha256": "159f06800377c68898b3898d70ddf98600f1e6644a7846774fd958ffdb5cccc4",
       "size": 98059
+    },
+    {
+      "manifest": {
+        "api_version": 2,
+        "format": 1,
+        "id": "table",
+        "kind": "scientific",
+        "python": "3.14",
+        "title": "Table",
+        "version": "0.1.0"
+      },
+      "repository": "Kitware/laboratorium-plugins",
+      "tag": "table-v0.1.0",
+      "asset": "table-0.1.0-py314.labplugin",
+      "size": 172420,
+      "sha256": "8db1785cc1642b4ed9276d5c51968c6914fd85bd06f10df01502741f573997b9"
     },
     {
       "manifest": {
