@@ -35,10 +35,10 @@ archive checksum and validation scope.
 | Proposal | [0.1.5](https://github.com/Kitware/laboratorium-plugins/releases/tag/proposal-v0.1.5) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/proposal-v0.1.5/proposal-0.1.5-py314.labplugin) |
 | Report | [0.1.4](https://github.com/Kitware/laboratorium-plugins/releases/tag/report-v0.1.4) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/report-v0.1.4/report-0.1.4-py314.labplugin) |
 | Script | [0.1.0](https://github.com/Kitware/laboratorium-plugins/releases/tag/script-v0.1.0) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/script-v0.1.0/script-0.1.0-py314.labplugin) |
-| Slides | [0.1.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/slides-v0.1.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/slides-v0.1.2/slides-0.1.2-py314.labplugin) |
+| Slides | [0.1.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/slides-v0.1.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/slides-v0.1.3/slides-0.1.3-py314.labplugin) |
 | Stratus | [0.3.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/stratus-v0.3.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/stratus-v0.3.3/stratus-0.3.3-py314.labplugin) |
 | Table | [0.1.0](https://github.com/Kitware/laboratorium-plugins/releases/tag/table-v0.1.0) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/table-v0.1.0/table-0.1.0-py314.labplugin) |
-| Volume | [0.9.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/volume-v0.9.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/volume-v0.9.3/volume-0.9.3-py314.labplugin) |
+| Volume | [0.9.4](https://github.com/Kitware/laboratorium-plugins/releases/tag/volume-v0.9.4) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/volume-v0.9.4/volume-0.9.4-py314.labplugin) |
 | VTI image viewer | [0.2.4](https://github.com/Kitware/laboratorium-plugins/releases/tag/vti-v0.2.4) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vti-v0.2.4/vti-0.2.4-py314.labplugin) |
 | VTP PolyData viewer | [0.2.4](https://github.com/Kitware/laboratorium-plugins/releases/tag/vtp-v0.2.4) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vtp-v0.2.4/vtp-0.2.4-py314.labplugin) |
 
