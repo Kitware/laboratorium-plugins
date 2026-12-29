@@ -18,15 +18,15 @@ archive checksum and validation scope.
 | --- | --- | --- |
 | AMReX | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/amrex-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/amrex-v0.2.3/amrex-0.2.3-py314.labplugin) |
 | Auctoris | [0.2.12](https://github.com/Kitware/laboratorium-plugins/releases/tag/auctoris-v0.2.12) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/auctoris-v0.2.12/auctoris-0.2.12-py314.labplugin) |
-| Cinema | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/cinema-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/cinema-v0.2.3/cinema-0.2.3-py314.labplugin) |
+| Cinema | [0.2.5](https://github.com/Kitware/laboratorium-plugins/releases/tag/cinema-v0.2.5) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/cinema-v0.2.5/cinema-0.2.5-py314.labplugin) |
 | Conspectus | [0.2.5](https://github.com/Kitware/laboratorium-plugins/releases/tag/conspectus-v0.2.5) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/conspectus-v0.2.5/conspectus-0.2.5-py314.labplugin) |
 | Dataset | [0.1.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/dataset-v0.1.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/dataset-v0.1.2/dataset-0.1.2-py314.labplugin) |
 | Files | [0.1.2](https://github.com/Kitware/laboratorium-plugins/releases/tag/files-v0.1.2) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/files-v0.1.2/files-0.1.2-py314.labplugin) |
-| Image | [0.1.4](https://github.com/Kitware/laboratorium-plugins/releases/tag/image-v0.1.4) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/image-v0.1.4/image-0.1.4-py314.labplugin) |
-| Imaginari | [0.2.8](https://github.com/Kitware/laboratorium-plugins/releases/tag/imaginari-v0.2.8) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/imaginari-v0.2.8/imaginari-0.2.8-py314.labplugin) |
+| Image | [0.1.5](https://github.com/Kitware/laboratorium-plugins/releases/tag/image-v0.1.5) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/image-v0.1.5/image-0.1.5-py314.labplugin) |
+| Imaginari | [0.2.9](https://github.com/Kitware/laboratorium-plugins/releases/tag/imaginari-v0.2.9) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/imaginari-v0.2.9/imaginari-0.2.9-py314.labplugin) |
 | MFEM | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/mfem-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/mfem-v0.2.3/mfem-0.2.3-py314.labplugin) |
 | MOOSE | [0.2.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/moose-v0.2.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/moose-v0.2.3/moose-0.2.3-py314.labplugin) |
-| Movie | [0.1.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/movie-v0.1.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/movie-v0.1.3/movie-0.1.3-py314.labplugin) |
+| Movie | [0.1.4](https://github.com/Kitware/laboratorium-plugins/releases/tag/movie-v0.1.4) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/movie-v0.1.4/movie-0.1.4-py314.labplugin) |
 | Notebook | [0.1.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/notebook-v0.1.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/notebook-v0.1.3/notebook-0.1.3-py314.labplugin) |
 | Operis | [0.2.18](https://github.com/Kitware/laboratorium-plugins/releases/tag/operis-v0.2.18) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/operis-v0.2.18/operis-0.2.18-py314.labplugin) |
 | Oscillator | [0.1.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/oscillator-v0.1.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/oscillator-v0.1.3/oscillator-0.1.3-py314.labplugin) |
@@ -38,9 +38,9 @@ archive checksum and validation scope.
 | Slides | [0.1.6](https://github.com/Kitware/laboratorium-plugins/releases/tag/slides-v0.1.6) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/slides-v0.1.6/slides-0.1.6-py314.labplugin) |
 | Stratus | [0.3.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/stratus-v0.3.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/stratus-v0.3.3/stratus-0.3.3-py314.labplugin) |
 | Table | [0.1.3](https://github.com/Kitware/laboratorium-plugins/releases/tag/table-v0.1.3) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/table-v0.1.3/table-0.1.3-py314.labplugin) |
-| Volume | [0.9.8](https://github.com/Kitware/laboratorium-plugins/releases/tag/volume-v0.9.8) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/volume-v0.9.8/volume-0.9.8-py314.labplugin) |
-| VTI image viewer | [0.2.6](https://github.com/Kitware/laboratorium-plugins/releases/tag/vti-v0.2.6) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vti-v0.2.6/vti-0.2.6-py314.labplugin) |
-| VTP PolyData viewer | [0.2.6](https://github.com/Kitware/laboratorium-plugins/releases/tag/vtp-v0.2.6) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vtp-v0.2.6/vtp-0.2.6-py314.labplugin) |
+| Volume | [0.9.9](https://github.com/Kitware/laboratorium-plugins/releases/tag/volume-v0.9.9) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/volume-v0.9.9/volume-0.9.9-py314.labplugin) |
+| VTI image viewer | [0.2.7](https://github.com/Kitware/laboratorium-plugins/releases/tag/vti-v0.2.7) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vti-v0.2.7/vti-0.2.7-py314.labplugin) |
+| VTP PolyData viewer | [0.2.7](https://github.com/Kitware/laboratorium-plugins/releases/tag/vtp-v0.2.7) | [Download archive](https://github.com/Kitware/laboratorium-plugins/releases/download/vtp-v0.2.7/vtp-0.2.7-py314.labplugin) |
 
 ## Install
 

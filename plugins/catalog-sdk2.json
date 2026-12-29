@@ -41,13 +41,13 @@
         "kind": "application",
         "python": "3.14",
         "title": "Cinema",
-        "version": "0.2.3"
+        "version": "0.2.5"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "cinema-v0.2.3",
-      "asset": "cinema-0.2.3-py314.labplugin",
-      "sha256": "05f9fde9c544c4634dded2925bc36decb1bcad5d3b5c3a86c98a85d0f732b19d",
-      "size": 155117
+      "tag": "cinema-v0.2.5",
+      "asset": "cinema-0.2.5-py314.labplugin",
+      "sha256": "7192aecadf86e4df5258d4378861b471cdf3705b938f9f63663d8f1fcd712fc7",
+      "size": 179297
     },
     {
       "manifest": {
@@ -105,13 +105,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Image",
-        "version": "0.1.4"
+        "version": "0.1.5"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "image-v0.1.4",
-      "asset": "image-0.1.4-py314.labplugin",
-      "size": 136586,
-      "sha256": "06d20f7361299cd9f5c8e49e0baf1ef258828d3438ef0e16967063a9dabeb0da"
+      "tag": "image-v0.1.5",
+      "asset": "image-0.1.5-py314.labplugin",
+      "size": 136716,
+      "sha256": "6f131b9b0a7b56115b859aa6ebebf889819b3daaad317d3dc58490531eaee201"
     },
     {
       "manifest": {
@@ -121,13 +121,13 @@
         "kind": "application",
         "python": "3.14",
         "title": "Imaginari",
-        "version": "0.2.8"
+        "version": "0.2.9"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "imaginari-v0.2.8",
-      "asset": "imaginari-0.2.8-py314.labplugin",
-      "sha256": "6422a4fadcd73725f9c932b7f6a1ba87dda1c9bb89a37c81ef67f2c381d44c72",
-      "size": 16496706
+      "tag": "imaginari-v0.2.9",
+      "asset": "imaginari-0.2.9-py314.labplugin",
+      "sha256": "721bed00fb2252fc79dc41e02c93bd028e844be4273d4763570a232ff210e0fa",
+      "size": 16511090
     },
     {
       "manifest": {
@@ -169,13 +169,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Movie",
-        "version": "0.1.3"
+        "version": "0.1.4"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "movie-v0.1.3",
-      "asset": "movie-0.1.3-py314.labplugin",
-      "size": 205785,
-      "sha256": "88f6c7778d57cf59e0735cebe2cae12b3865a1b7f6e98e8913f0eb2bacaa585e"
+      "tag": "movie-v0.1.4",
+      "asset": "movie-0.1.4-py314.labplugin",
+      "size": 206169,
+      "sha256": "b825d759df5e1c36d73b06d05b93423b18ff9df606bcd2700da636c1088f240d"
     },
     {
       "manifest": {
@@ -385,13 +385,13 @@
           }
         ],
         "title": "Volume",
-        "version": "0.9.8"
+        "version": "0.9.9"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "volume-v0.9.8",
-      "asset": "volume-0.9.8-py314.labplugin",
-      "sha256": "3936461434966524242c50e32045c73e6b94a9f1ce2fab2a8b4ed79c1468a0c7",
-      "size": 622641
+      "tag": "volume-v0.9.9",
+      "asset": "volume-0.9.9-py314.labplugin",
+      "sha256": "57f015f71c0c6a5efc202371124ac547e35ee0bb396f69d8efc6e9ebde71d6dc",
+      "size": 620025
     },
     {
       "manifest": {
@@ -407,13 +407,13 @@
           }
         ],
         "title": "VTI image viewer",
-        "version": "0.2.6"
+        "version": "0.2.7"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "vti-v0.2.6",
-      "asset": "vti-0.2.6-py314.labplugin",
-      "sha256": "d1347e4330905a4cb900d7f18e175826fe75aef3f48d27b7c68bb4a996b008f2",
-      "size": 117404,
+      "tag": "vti-v0.2.7",
+      "asset": "vti-0.2.7-py314.labplugin",
+      "sha256": "0ba143693c52dfee414150d1ad3fdc96b110b4923739bc0177cb5aceb6b07c43",
+      "size": 73731,
       "runtimes": [
         {
           "files": {
@@ -453,13 +453,13 @@
           }
         ],
         "title": "VTP PolyData viewer",
-        "version": "0.2.6"
+        "version": "0.2.7"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "vtp-v0.2.6",
-      "asset": "vtp-0.2.6-py314.labplugin",
-      "sha256": "bbe89f440843a7594c3cf79740db7c58cf79aae376cf12da0423d62f77333f3b",
-      "size": 164733,
+      "tag": "vtp-v0.2.7",
+      "asset": "vtp-0.2.7-py314.labplugin",
+      "sha256": "3cf733f30509a21857b6f132fcb76ef3e7ac5bb9e4f45acb62b80a360f00f42c",
+      "size": 122917,
       "runtimes": [
         {
           "files": {
