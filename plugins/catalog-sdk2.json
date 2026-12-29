@@ -25,13 +25,13 @@
         "kind": "application",
         "python": "3.14",
         "title": "Auctoris",
-        "version": "0.2.10"
+        "version": "0.2.12"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "auctoris-v0.2.10",
-      "asset": "auctoris-0.2.10-py314.labplugin",
-      "sha256": "71242f5f5b42341e852ac762044e889d8f70651cedcfdbedc21ab7ccec700480",
-      "size": 66562
+      "tag": "auctoris-v0.2.12",
+      "asset": "auctoris-0.2.12-py314.labplugin",
+      "sha256": "b591f3728fc54950b974fd0d63447a8245e17b474b8afabc14cbc9206301b6bf",
+      "size": 88474
     },
     {
       "manifest": {
@@ -73,13 +73,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Dataset",
-        "version": "0.1.0"
+        "version": "0.1.2"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "dataset-v0.1.0",
-      "asset": "dataset-0.1.0-py314.labplugin",
-      "sha256": "cb1ccbe8154f1b5502d45a34df02c5129cfcf5d9259cb4b6b9e06decd6d7a5f6",
-      "size": 2925
+      "tag": "dataset-v0.1.2",
+      "asset": "dataset-0.1.2-py314.labplugin",
+      "sha256": "7e52e811684cc65b71a205283287ba3e61f03ecac6e952e0c122ad32eea31d5b",
+      "size": 3059
     },
     {
       "manifest": {
@@ -89,13 +89,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Files",
-        "version": "0.1.0"
+        "version": "0.1.2"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "files-v0.1.0",
-      "asset": "files-0.1.0-py314.labplugin",
-      "sha256": "ac2c67f47f63a65ab6a2bed9bb995f431182272b1f8762b3de680bdaefce6848",
-      "size": 2014
+      "tag": "files-v0.1.2",
+      "asset": "files-0.1.2-py314.labplugin",
+      "sha256": "f6bc9c60cbe5ef9ddf56848382b127e7cb8e29311d3dddb189d61011eff7653b",
+      "size": 2214
     },
     {
       "manifest": {
@@ -105,13 +105,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Image",
-        "version": "0.1.1"
+        "version": "0.1.4"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "image-v0.1.1",
-      "asset": "image-0.1.1-py314.labplugin",
-      "size": 129376,
-      "sha256": "8ecea0f0efae1f52823ece0b4aeff69aa855b8199aab2032b797589e50ebfc81"
+      "tag": "image-v0.1.4",
+      "asset": "image-0.1.4-py314.labplugin",
+      "size": 136586,
+      "sha256": "06d20f7361299cd9f5c8e49e0baf1ef258828d3438ef0e16967063a9dabeb0da"
     },
     {
       "manifest": {
@@ -121,13 +121,13 @@
         "kind": "application",
         "python": "3.14",
         "title": "Imaginari",
-        "version": "0.2.4"
+        "version": "0.2.8"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "imaginari-v0.2.4",
-      "asset": "imaginari-0.2.4-py314.labplugin",
-      "sha256": "e7a29574e0a6c0b0fbbce9ac130ea9de012d8319e1b05b534569406ac5dbb029",
-      "size": 16493761
+      "tag": "imaginari-v0.2.8",
+      "asset": "imaginari-0.2.8-py314.labplugin",
+      "sha256": "6422a4fadcd73725f9c932b7f6a1ba87dda1c9bb89a37c81ef67f2c381d44c72",
+      "size": 16496706
     },
     {
       "manifest": {
@@ -169,13 +169,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Movie",
-        "version": "0.1.0"
+        "version": "0.1.3"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "movie-v0.1.0",
-      "asset": "movie-0.1.0-py314.labplugin",
-      "size": 180096,
-      "sha256": "668351f14e160825644a2206c68b84e1416fbdf0f5b044513690e9349e652a5c"
+      "tag": "movie-v0.1.3",
+      "asset": "movie-0.1.3-py314.labplugin",
+      "size": 205785,
+      "sha256": "88f6c7778d57cf59e0735cebe2cae12b3865a1b7f6e98e8913f0eb2bacaa585e"
     },
     {
       "manifest": {
@@ -185,13 +185,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Notebook",
-        "version": "0.1.0"
+        "version": "0.1.3"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "notebook-v0.1.0",
-      "asset": "notebook-0.1.0-py314.labplugin",
-      "size": 1095497,
-      "sha256": "ab2539a24894f58739975656866a1b8d38f4988c6b31664e3ac421951f1f90b4"
+      "tag": "notebook-v0.1.3",
+      "asset": "notebook-0.1.3-py314.labplugin",
+      "size": 1105653,
+      "sha256": "e9786097d111237d987e27fd4617589c55591b5b3509984c83cb7238529b6d86"
     },
     {
       "manifest": {
@@ -201,13 +201,13 @@
         "kind": "application",
         "python": "3.14",
         "title": "Operis",
-        "version": "0.2.10"
+        "version": "0.2.18"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "operis-v0.2.10",
-      "asset": "operis-0.2.10-py314.labplugin",
-      "sha256": "6a1dc3c26da53512bfa2a76b741b33f18337de148997708efedff1912de3d06f",
-      "size": 33355
+      "tag": "operis-v0.2.18",
+      "asset": "operis-0.2.18-py314.labplugin",
+      "sha256": "c2d70f3e19ade37a4dcbcde23afa34963ae981cf0ed7dcf20c97d14585de1d14",
+      "size": 224084
     },
     {
       "manifest": {
@@ -233,13 +233,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Paper",
-        "version": "0.2.4"
+        "version": "0.2.7"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "paper-v0.2.4",
-      "asset": "paper-0.2.4-py314.labplugin",
-      "size": 2861748,
-      "sha256": "60f4078fa9713a6ae2b3e3edfdaa4d626c55faec19370dcd81bacbf249f94f5a"
+      "tag": "paper-v0.2.7",
+      "asset": "paper-0.2.7-py314.labplugin",
+      "size": 2891500,
+      "sha256": "e093240a0f1827d9230745f089d9044c617ea5a2e171fe3fa29c9013382eb1c6"
     },
     {
       "manifest": {
@@ -265,13 +265,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Proposal",
-        "version": "0.1.5"
+        "version": "0.1.8"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "proposal-v0.1.5",
-      "asset": "proposal-0.1.5-py314.labplugin",
-      "size": 2861401,
-      "sha256": "062ae20733ae490af31efbb7e40ed015dbddf8e4e3d70228f3797ecc76983fde"
+      "tag": "proposal-v0.1.8",
+      "asset": "proposal-0.1.8-py314.labplugin",
+      "size": 2924658,
+      "sha256": "b8410ddaaa688a1cb6f1f2e7e739bf469455a2bb20b2be9ca382225d06c08a1c"
     },
     {
       "manifest": {
@@ -281,13 +281,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Report",
-        "version": "0.1.4"
+        "version": "0.1.7"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "report-v0.1.4",
-      "asset": "report-0.1.4-py314.labplugin",
-      "size": 2799661,
-      "sha256": "fb5a7647421a20e17711b4ef0f4b341135a63cbc3d19ec4d731200bc7359d53c"
+      "tag": "report-v0.1.7",
+      "asset": "report-0.1.7-py314.labplugin",
+      "size": 2812198,
+      "sha256": "4389873c9b0cd80ff4799dd8a514dc95fd61a9076fb5a601f5d78cc3780b66a4"
     },
     {
       "manifest": {
@@ -297,13 +297,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Script",
-        "version": "0.1.0"
+        "version": "0.1.3"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "script-v0.1.0",
-      "asset": "script-0.1.0-py314.labplugin",
-      "size": 26008,
-      "sha256": "336b1fac5bfda4b22e8ca3eb11ad1523d9d3d64bd8e31ad845bd7dacfe5fdfc4"
+      "tag": "script-v0.1.3",
+      "asset": "script-0.1.3-py314.labplugin",
+      "size": 36574,
+      "sha256": "2a198e4a81168e88820c58274711afd03e991555785ebecd10e07a6371a5cc7b"
     },
     {
       "manifest": {
@@ -313,13 +313,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Slides",
-        "version": "0.1.3"
+        "version": "0.1.6"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "slides-v0.1.3",
-      "asset": "slides-0.1.3-py314.labplugin",
-      "size": 179035,
-      "sha256": "c3d46dde85e24a6b83f3a14400252d68a49250eada9e09f04779e0b034d8087d"
+      "tag": "slides-v0.1.6",
+      "asset": "slides-0.1.6-py314.labplugin",
+      "size": 245878,
+      "sha256": "71f610a70917a4a8ecbdac406fb6090a8d3b330163a41936d1fce1581dce6a0b"
     },
     {
       "manifest": {
@@ -345,13 +345,13 @@
         "kind": "scientific",
         "python": "3.14",
         "title": "Table",
-        "version": "0.1.0"
+        "version": "0.1.3"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "table-v0.1.0",
-      "asset": "table-0.1.0-py314.labplugin",
-      "size": 172420,
-      "sha256": "8db1785cc1642b4ed9276d5c51968c6914fd85bd06f10df01502741f573997b9"
+      "tag": "table-v0.1.3",
+      "asset": "table-0.1.3-py314.labplugin",
+      "size": 190820,
+      "sha256": "9bc2dd66e8bc4142affc5eb58dc484788d461e54a064764b03b30075cfc2d737"
     },
     {
       "manifest": {
@@ -385,37 +385,13 @@
           }
         ],
         "title": "Volume",
-        "version": "0.9.4"
+        "version": "0.9.8"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "volume-v0.9.4",
-      "asset": "volume-0.9.4-py314.labplugin",
-      "sha256": "d2c1efb9c1ed640a9d03fec8034a56f563216d9304932b6e5719e4d3ab810d47",
-      "size": 605649,
-      "runtimes": [
-        {
-          "files": {
-            "vtk-methods.json": {
-              "sha256": "cad9fad347c514105cb4c490b21088abb4bfb0b19582f6d5a32f26750e507e36",
-              "size": 1601719
-            },
-            "vtkWebAssembly.mjs": {
-              "sha256": "5ea95b0c00f67c9d8de03ddab38b4b31b25a9edc68a455b8c71751bdfa1e319d",
-              "size": 279297
-            },
-            "vtkWebAssembly.wasm": {
-              "sha256": "4a5b9c1151feda2c6cc5eaed671cb5b3e76a029db76bc0722e4c8cfbd5b7baf2",
-              "size": 86560061
-            }
-          },
-          "id": "vtk_wasm",
-          "sha256": "cd04fc747e6a1b897f02eb2dae056e33d5363810c58d493196282c2b410efabd",
-          "size": 13116969,
-          "url": "https://raw.githubusercontent.com/Kitware/vtk-wasm/c20df9cb4e9ac74da0069bd4a3eb8bec367f36e2/latest/vtk-wasm32-emscripten.tar.gz",
-          "format": "vtk-wasm-tar",
-          "api": "vtk-wasm-standalone-v3"
-        }
-      ]
+      "tag": "volume-v0.9.8",
+      "asset": "volume-0.9.8-py314.labplugin",
+      "sha256": "3936461434966524242c50e32045c73e6b94a9f1ce2fab2a8b4ed79c1468a0c7",
+      "size": 622641
     },
     {
       "manifest": {
@@ -431,13 +407,13 @@
           }
         ],
         "title": "VTI image viewer",
-        "version": "0.2.4"
+        "version": "0.2.6"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "vti-v0.2.4",
-      "asset": "vti-0.2.4-py314.labplugin",
-      "sha256": "838034fffd7c6f170e8f1e70638dd138784fceef41f2908f29027ac277d04959",
-      "size": 74248,
+      "tag": "vti-v0.2.6",
+      "asset": "vti-0.2.6-py314.labplugin",
+      "sha256": "d1347e4330905a4cb900d7f18e175826fe75aef3f48d27b7c68bb4a996b008f2",
+      "size": 117404,
       "runtimes": [
         {
           "files": {
@@ -477,13 +453,13 @@
           }
         ],
         "title": "VTP PolyData viewer",
-        "version": "0.2.4"
+        "version": "0.2.6"
       },
       "repository": "Kitware/laboratorium-plugins",
-      "tag": "vtp-v0.2.4",
-      "asset": "vtp-0.2.4-py314.labplugin",
-      "sha256": "d746f65e3c51dfcf1e421d79c7e2e96cc7015c13ac39b38c66e6c7bb4f04f405",
-      "size": 106077,
+      "tag": "vtp-v0.2.6",
+      "asset": "vtp-0.2.6-py314.labplugin",
+      "sha256": "bbe89f440843a7594c3cf79740db7c58cf79aae376cf12da0423d62f77333f3b",
+      "size": 164733,
       "runtimes": [
         {
           "files": {
